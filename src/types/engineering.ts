@@ -45,7 +45,8 @@ export type TopTabId =
   | 'optimization'
   | 'verification'
   | 'report'
-  | 'settings';
+  | 'settings'
+  | 'about';
 
 export interface RebarItem {
   id: string;

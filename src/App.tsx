@@ -12,6 +12,7 @@ import { runDesignAnalysis } from './engine/calculator';
 import { generateBarsFromConfig } from './engine/rebarLayout';
 import { convertDesignInputUnits } from './engine/units';
 import { TopNavTabs } from './components/TopNavTabs';
+import { Footer } from './components/Footer';
 import { MainInputWorksheet } from './views/MainInputWorksheet';
 import { SlendernessView } from './views/SlendernessView';
 import { InteractionDiagramView } from './views/InteractionDiagramView';
@@ -22,6 +23,7 @@ import { OptimizationView } from './views/OptimizationView';
 import { VerificationView } from './views/VerificationView';
 import { ReportView } from './views/ReportView';
 import { SettingsView } from './views/SettingsView';
+import { AboutUsView } from './views/AboutUsView';
 
 const STORAGE_PROJECT_KEY = 'rc_design_studio_project_v2';
 const STORAGE_SETTINGS_KEY = 'rc_design_studio_settings_v2';
@@ -287,7 +289,16 @@ export default function App() {
             onResetAllData={handleResetAllData}
           />
         )}
+
+        {activeTab === 'about' && <AboutUsView />}
       </main>
+
+      <Footer
+        onOpenAboutUs={() => {
+          setActiveTab('about');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+      />
     </div>
   );
 }

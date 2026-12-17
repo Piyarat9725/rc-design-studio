@@ -21,6 +21,7 @@ export const TOP_TABS: Array<{ id: TopTabId; labelEn: string; labelTh: string }>
   { id: 'verification', labelEn: '8. Verification', labelTh: 'ทวนสอบมาตรฐาน' },
   { id: 'report', labelEn: '9. Report', labelTh: 'รายงาน A4' },
   { id: 'settings', labelEn: '10. Settings', labelTh: 'ตั้งค่า' },
+  { id: 'about', labelEn: '11. About Us', labelTh: 'เกี่ยวกับเว็บไซต์' },
 ];
 
 interface Props {
